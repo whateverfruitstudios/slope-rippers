@@ -9,3 +9,5 @@ The game is built with Three.js and Vite, and with a team of Grok Bots. Casper d
 It is designed to be paid up front, with no ads and no in-game purchases. It is in development and not for sale yet.
 
 The source code is private.
+
+Follow development on X: [@WhateverFruitSt](https://x.com/WhateverFruitSt)
